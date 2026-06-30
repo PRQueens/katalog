@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BANN-KATALOG · Aktenarchiv</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<div id="lockScreen" class="lock-screen">
+  <form id="lockForm" class="lock-box">
+    <svg viewBox="0 0 24 24" class="lock-icon" aria-hidden="true"><rect x="4" y="11" width="16" height="9" rx="1.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4" fill="none" stroke-width="2"/></svg>
+    <h2 class="lock-title">Nur fürs Team</h2>
+    <p class="lock-sub">Bitte Team-Passwort eingeben.</p>
+    <input id="lockInput" type="password" placeholder="Passwort" autocomplete="off">
+    <button type="submit" class="lock-btn">Zugang freischalten</button>
+    <p id="lockError" class="lock-error" hidden>Falsches Passwort.</p>
+  </form>
+</div>
+
+<div id="appContent" class="app-content" hidden>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="badge">
+      <svg viewBox="0 0 100 100" class="badge-star" aria-hidden="true">
+        <polygon points="50,2 61,37 98,37 68,59 79,95 50,73 21,95 32,59 2,37 39,37"/>
+      </svg>
+      <div class="badge-text">
+        <span class="badge-eyebrow">Aktenarchiv</span>
+        <h1 class="badge-title">BANN&shy;KATALOG</h1>
+      </div>
+    </div>
+    <p class="header-sub">Öffentliches Verzeichnis gesperrter Spielerkonten — gepflegt vom Serverteam.</p>
+  </div>
+</header>
+
+<main class="main">
+
+  <section class="toolbar">
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input id="search" type="text" placeholder="Name, Steam-ID oder Aktenzeichen suchen…" autocomplete="off">
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Nach Grund filtern"></div>
+  </section>
+
+  <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+  <section class="records" id="records"></section>
+
+  <p class="empty" id="emptyState" hidden>Keine Akte gefunden. Anderen Suchbegriff versuchen.</p>
+
+</main>
+
+<footer class="footer">
+  <p>Daten werden in <code>bans.json</code> gepflegt. Letzte Aktualisierung siehe Eintrag „Stand“ in der Datei.</p>
+</footer>
+
+</div>
+
+<script src="lock.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

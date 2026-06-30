@@ -1,0 +1,55 @@
+{
+  "stand": "2026-06-30",
+  "eintraege": [
+    {
+      "aktenzeichen": "BK-0142",
+      "name": "Max_Mustermann",
+      "id": "STEAM_0:1:123456",
+      "grund": "Cheating / Aimbot",
+      "kategorie": "Cheating",
+      "dauer": "Permanent",
+      "datum": "2026-05-12",
+      "admin": "Admin_Lara"
+    },
+    {
+      "aktenzeichen": "BK-0143",
+      "name": "Tony_Romano",
+      "id": "STEAM_0:0:987654",
+      "grund": "Beleidigung im Voice-Chat",
+      "kategorie": "Verhalten",
+      "dauer": "7 Tage",
+      "datum": "2026-06-20",
+      "admin": "Admin_Kevin"
+    },
+    {
+      "aktenzeichen": "BK-0144",
+      "name": "Sandra_Klein",
+      "id": "STEAM_0:1:445566",
+      "grund": "Metagaming / Powergaming",
+      "kategorie": "Regelverstoß",
+      "dauer": "14 Tage",
+      "datum": "2026-06-25",
+      "admin": "Admin_Lara"
+    },
+    {
+      "aktenzeichen": "BK-0145",
+      "name": "Dennis_Wolf",
+      "id": "STEAM_0:0:778899",
+      "grund": "Exploit / Dupe-Bug ausgenutzt",
+      "kategorie": "Cheating",
+      "dauer": "Permanent",
+      "datum": "2026-06-01",
+      "admin": "Admin_Yusuf"
+    },
+    {
+      "aktenzeichen": "BK-0146",
+      "name": "Carla_Berg",
+      "id": "STEAM_0:1:332211",
+      "grund": "Werbung für anderen Server",
+      "kategorie": "Verhalten",
+      "dauer": "3 Tage",
+      "datum": "2026-04-02",
+      "admin": "Admin_Kevin"
+    }
+  ]
+}
